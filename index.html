@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dilnoza Nurmatova | Shaxsiy sahifa</title>
+    <meta name="description" content="Dilnoza Nurmatova - kontakt ma'lumotlari va portfolio">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary: #6a11cb;
+            --secondary: #2575fc;
+            --dark: #121212;
+            --light: #f8f9fa;
+            --gray: #333;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(15px);
+            border-radius: 20px;
+            width: 100%;
+            max-width: 420px;
+            padding: 40px 30px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .avatar {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            border: 5px solid white;
+            margin-bottom: 20px;
+            object-fit: cover;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        h1 {
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+        
+        .title {
+            font-size: 18px;
+            opacity: 0.9;
+            margin-bottom: 30px;
+            font-weight: 300;
+        }
+        
+        .contacts {
+            margin: 30px 0;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            padding: 14px;
+            margin: 12px 0;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 12px;
+            transition: all 0.3s;
+            text-decoration: none;
+            color: white;
+            font-size: 17px;
+        }
+        
+        .contact-item:hover {
+            background: rgba(255, 255, 255, 0.25);
+            transform: translateY(-3px);
+        }
+        
+        .contact-item i {
+            font-size: 22px;
+            width: 30px;
+        }
+        
+        .socials {
+            margin-top: 35px;
+        }
+        
+        .socials a {
+            display: inline-block;
+            margin: 0 12px;
+            font-size: 28px;
+            color: white;
+            opacity: 0.8;
+            transition: all 0.3s;
+        }
+        
+        .socials a:hover {
+            opacity: 1;
+            transform: translateY(-5px);
+        }
+        
+        @media (max-width: 480px) {
+            .card {
+                padding: 30px 20px;
+            }
+            h1 { font-size: 24px; }
+            .contact-item { font-size: 16px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <!-- Rasmingizni shu yerga qo'ying (masalan, photos/dilnoza.jpg) -->
+        <img src="https://via.placeholder.com/300" alt="Dilnoza Nurmatova" class="avatar" id="avatar">
+
+        <h1>Dilnoza Nurmatova</h1>
+        <p class="title">Siz izlagan kontaktlar quyida 👇</p>
+
+        <div class="contacts">
+            <a href="tel:+998901234567" class="contact-item">
+                <i class="fas fa-phone"></i>
+                <span>+998 90 123 45 67</span>
+            </a>
+
+            <a href="https://t.me/dilnoza_nurmatova" class="contact-item" target="_blank">
+                <i class="fab fa-telegram"></i>
+                <span>@dilnoza_nurmatova</span>
+            </a>
+
+            <a href="mailto:dilnoza.nurmatova@mail.ru" class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>dilnoza.nurmatova@mail.ru</span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/dilnoza-nurmatova" class="contact-item" target="_blank">
+                <i class="fab fa-linkedin"></i>
+                <span>linkedin.com/in/dilnoza-nurmatova</span>
+            </a>
+        </div>
+
+        <div class="socials">
+            <a href="https://instagram.com/dilnoza_nurmatova" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://t.me/dilnoza_nurmatova" target="_blank"><i class="fab fa-telegram"></i></a>
+            <a href="https://facebook.com/dilnoza.nurmatova" target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://twitter.com/dilnoza_n" target="_blank"><i class="fab fa-twitter"></i></a>
+        </div>
+    </div>
+
+    <script>
+        // Agar o‘zingizning rasmingiz bo‘lsa, quyidagi qatorni o‘zgartiring
+        // document.getElementById("avatar").src = "rasmlar/dilnoza.jpg";
+
+        // Telefon raqamiga bosganda qo‘ng‘iroq qilish
+        document.querySelectorAll('a[href^="tel:"]').forEach(link => {
+            link.addEventListener('click', () => {
+                alert('Qo‘ng‘iroq qilinmoqda...');
+            });
+        });
+    </script>
+</body>
+</html>
